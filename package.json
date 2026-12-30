@@ -19,7 +19,7 @@
     "skills": "1.7.4"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "mermaid": "12.2.0"
   },
   "allowScripts": {
